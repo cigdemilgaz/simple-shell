@@ -1,0 +1,9 @@
+# Compiled binaries and object files
+myshell
+*.o
+*.out
+
+# OS / Editor files
+.DS_Store
+*.swp
+*~
